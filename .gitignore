@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+artifacts/
+cache/
+types/
+typechain-types/
+
+# Generated output folders (from testing scripts)
+output/
+test-output/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Hardhat
+deployments/localhost/
+fhevmTemp/
+
+# Lock files (optional - some prefer to keep package-lock.json)
+# package-lock.json
+
+# Logs
+*.log
+npm-debug.log*
